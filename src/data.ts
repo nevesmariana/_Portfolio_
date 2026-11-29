@@ -6,7 +6,7 @@ export type Projeto = {
   problema: string; solucao: string; tecnologias: string[]; contribuicoes: string;
 };
 
-export type Curso = { id: number; titulo: string; descricao: string; link: string };
+export type Curso = { id: number; titulo: string; link: string };
 
 const koitechLog: Projeto = {
   id: 5,
