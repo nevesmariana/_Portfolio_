@@ -202,6 +202,7 @@ export default function App() {
             {cursos.map((c) => (
               <li key={c.id}>
                 <div><strong>{c.titulo}</strong></div>
+                <a href={asset(c.link)} target="_blank" rel="noreferrer">Abrir certificado</a>
               </li>
             ))}
           </ul>
