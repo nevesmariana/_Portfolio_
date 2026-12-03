@@ -107,9 +107,15 @@ function Detalhe({ p, onClose }: { p: Projeto | null; onClose: () => void }) {
             <section><h4>O problema</h4><p>{d.problema}</p></section>
             <section><h4>A solução</h4><p>{d.solucao}</p></section>
             <section>
-              <h4>Tecnologias</h4>
+              <h4>Hard skills</h4>
               <ul className="itens">{d.tecnologias.map((t) => <li key={t}>{tech(t)[0]}</li>)}</ul>
             </section>
+            {d.soft && d.soft.length > 0 && (
+              <section>
+                <h4>Soft skills</h4>
+                <dl className="uso">{d.soft.map((s) => <div key={s.nome}><dt>{s.nome}</dt><dd>{s.situacao}</dd></div>)}</dl>
+              </section>
+            )}
             <section><h4>Minha contribuição</h4><p>{d.contribuicoes}</p></section>
             <a className="btn" href={d.link} target="_blank" rel="noreferrer">Ver no GitHub</a>
           </div>

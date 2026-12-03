@@ -640,6 +640,25 @@ h4 {
     margin-top: 1.6rem
 }
 
+.uso div {
+    padding: .7rem 0;
+    border-top: 1px solid var(--areia)
+}
+
+.uso div:first-child {
+    padding-top: 0;
+    border-top: 0
+}
+
+.uso dt {
+    font: 700 1.15rem var(--serif);
+    color: var(--bordo)
+}
+
+.uso dd {
+    opacity: .9
+}
+
 @media (max-width:820px) {
 
     .hero,
